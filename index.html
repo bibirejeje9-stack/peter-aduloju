@@ -221,6 +221,20 @@ header.scrolled{background:rgba(5,6,10,.78);backdrop-filter:blur(14px);-webkit-b
   background:rgba(61,169,255,.08);border:1px solid var(--line);color:var(--cyan);margin-bottom:18px}
 .svc-icon svg{width:24px;height:24px}
 
+
+/* Project-based service offerings */
+.svc.svc-offer{align-items:stretch;text-align:left;padding:28px;overflow:visible;gap:14px}
+.svc-offer h3{font-size:20px;line-height:1.25;margin:0;color:var(--txt);text-transform:none}
+.svc-offer .svc-desc{color:var(--txt-muted);line-height:1.55;margin:0;flex:1}
+.svc-cost{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0;display:flex;flex-direction:column;gap:5px}
+.svc-cost span{font-size:11px;font-weight:600;color:var(--txt-muted)}
+.svc-cost strong{color:var(--cyan);font-size:clamp(19px,2vw,24px);line-height:1.3;letter-spacing:-.03em}
+.svc-offer h4{font-size:13px;color:var(--txt);margin:0}
+.svc-offer ul{list-style:none;display:grid;gap:7px;margin:0 0 6px;padding:0;font-size:13px;color:var(--txt-muted);line-height:1.45}
+.svc-offer li{display:flex;gap:8px;align-items:baseline}.svc-offer li::before{content:'✓';color:var(--ok);flex:none}
+.svc-offer .svc-cta{margin-top:auto;width:100%;justify-content:center;text-align:center}
+.svc-pricing-note{color:var(--txt-muted);font-size:13px;line-height:1.6;margin:22px 0 0;max-width:960px}
+
 /* ---------- projects ---------- */
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:38px}
 .fbtn{padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--txt-dim);
@@ -689,41 +703,84 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px;background:var(--bg-
   <div class="container">
     <div class="sec-head">
       <span class="eyebrow reveal">SERVICES</span>
-      <h2 class="reveal d1">ENGINEERING SERVICES</h2>
-      <p class="reveal d2">Hardware designed around your product requirements.</p>
+      <h2 class="reveal d1">ENGINEERING SERVICES &amp; PRICING</h2>
+      <p class="reveal d2">Project-based engineering, from targeted board revisions to complete electronic product development. Explore the scope, typical deliverables and budget range for your project.</p>
     </div>
     <div class="svc-grid">
-      <div class="svc reveal">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/><path d="M8 6v12M16 6v12" stroke="#41e2ff" stroke-linecap="round"/></svg></div>
-        <div class="no">/01</div><h3>CUSTOM PCB DESIGN</h3>
-        <p>Schematic capture, component selection, placement, routing and production-ready PCB layouts.</p>
-      </div>
-      <div class="svc">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="6" width="12" height="12" rx="2"/><circle cx="12" cy="12" r="2.4"/><path d="M8 2v4M16 2v4M8 18v4M16 18v4M2 8h4M2 16h4M18 8h4M18 16h4"/></svg></div>
-        <div class="no">/02</div><h3>EMBEDDED SYSTEMS</h3>
-        <p>ESP32, STM32, Arduino, nRF, Raspberry Pi and custom MCU-based hardware.</p>
-      </div>
-      <div class="svc">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12c3-5 6-5 9 0s6 5 9 0M5 16c2-3 4-3 6 0s4 3 6 0" stroke-linecap="round"/><circle cx="12" cy="8" r="1.6"/></svg></div>
-        <div class="no">/03</div><h3>IoT &amp; WIRELESS</h3>
-        <p>BLE, Wi-Fi, LoRa, LoRaWAN, GPS, sensors and low-power connected devices.</p>
-      </div>
-      <div class="svc">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 20l8-16 4 8 3-5 3 13" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="no">/04</div><h3>HIGH-SPEED &amp; RF PCB</h3>
-        <p>Controlled impedance, signal integrity, power integrity, RF routing and multilayer design.</p>
-      </div>
-      <div class="svc">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12a9 9 0 0 1 18 0M7 12a5 5 0 0 1 10 0M11 12a1.5 1.5 0 0 1 2 0" stroke-linecap="round"/></svg></div>
-        <div class="no">/05</div><h3>AUDIO &amp; ANALOG</h3>
-        <p>DAC, ADC, amplifier, mixer, preamp, DSP and low-noise analog PCB design.</p>
-      </div>
-      <div class="svc">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-4 7-10a7 7 0 1 0-14 0c0 6 7 10 7 10z"/><circle cx="12" cy="11" r="2.2"/></svg></div>
-        <div class="no">/06</div><h3>WEARABLE &amp; MEDICAL</h3>
-        <p>Compact low-power sensing hardware, ECG, SpO₂, biosensors and wearables.</p>
-      </div>
+      <article class="svc svc-offer">
+        <h3>PCB Redesign &amp; Optimization</h3>
+        <p class="svc-desc">For existing designs that need a revision, improved manufacturability, reliability or a component update.</p>
+        <div class="svc-cost"><span>Indicative project investment (USD)</span><strong>$1,000 – $5,000</strong></div>
+        <h4>Typical deliverables</h4>
+        <ul><li>Design audit and agreed revisions</li><li>Updated schematic and PCB source files</li><li>BOM and manufacturing outputs</li></ul>
+        <a class="btn btn-ghost svc-cta" href="#contact" data-service="PCB Redesign &amp; Optimization">Request a quote <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="svc svc-offer">
+        <h3>Custom PCB Design</h3>
+        <p class="svc-desc">For a new board with defined electrical and mechanical requirements.</p>
+        <div class="svc-cost"><span>Indicative project investment (USD)</span><strong>$1,500 – $4,000</strong></div>
+        <h4>Typical deliverables</h4>
+        <ul><li>Schematic and component selection</li><li>PCB layout and DFM review</li><li>Gerbers, drill files, BOM and pick-and-place</li></ul>
+        <a class="btn btn-ghost svc-cta" href="#contact" data-service="Custom PCB Design">Request a quote <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="svc svc-offer">
+        <h3>Embedded Systems &amp; Firmware</h3>
+        <p class="svc-desc">For MCU-based products using STM32, ESP32, nRF or similar platforms.</p>
+        <div class="svc-cost"><span>Indicative project investment (USD)</span><strong>$2,000 – $5,000</strong></div>
+        <h4>Typical deliverables</h4>
+        <ul><li>Hardware architecture and PCB design</li><li>Firmware within agreed scope</li><li>Source code and interface documentation</li></ul>
+        <a class="btn btn-ghost svc-cta" href="#contact" data-service="Embedded Systems &amp; Firmware">Request a quote <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="svc svc-offer">
+        <h3>High-Speed &amp; RF PCB</h3>
+        <p class="svc-desc">For multilayer boards with demanding routing, impedance and interface constraints.</p>
+        <div class="svc-cost"><span>Indicative project investment (USD)</span><strong>$2,500 – $6,000</strong></div>
+        <h4>Typical deliverables</h4>
+        <ul><li>Stack-up and routing constraints</li><li>High-speed/RF PCB layout</li><li>Manufacturing and design documentation</li></ul>
+        <a class="btn btn-ghost svc-cta" href="#contact" data-service="High-Speed &amp; RF PCB">Request a quote <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="svc svc-offer">
+        <h3>Precision Analog &amp; Sensor Electronics</h3>
+        <p class="svc-desc">For low-noise instrumentation, precision ADCs and sensor interfaces.</p>
+        <div class="svc-cost"><span>Indicative project investment (USD)</span><strong>$1,500 – $4,000</strong></div>
+        <h4>Typical deliverables</h4>
+        <ul><li>Analog front-end and signal conditioning</li><li>Noise-aware layout and reference design</li><li>Schematic, PCB and manufacturing files</li></ul>
+        <a class="btn btn-ghost svc-cta" href="#contact" data-service="Precision Analog &amp; Sensor Electronics">Request a quote <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="svc svc-offer">
+        <h3>IoT &amp; Wireless</h3>
+        <p class="svc-desc">For connected devices using BLE, Wi-Fi, LoRa or low-power sensors.</p>
+        <div class="svc-cost"><span>Indicative project investment (USD)</span><strong>$2,000 – $5,000</strong></div>
+        <h4>Typical deliverables</h4>
+        <ul><li>Connectivity and power architecture</li><li>RF-aware hardware layout</li><li>Design files and integration documentation</li></ul>
+        <a class="btn btn-ghost svc-cta" href="#contact" data-service="IoT &amp; Wireless">Request a quote <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="svc svc-offer">
+        <h3>Audio &amp; Analog</h3>
+        <p class="svc-desc">For audio equipment, ADC/DAC circuits, preamps and mixed-signal electronics.</p>
+        <div class="svc-cost"><span>Indicative project investment (USD)</span><strong>$1,500 – $4,000</strong></div>
+        <h4>Typical deliverables</h4>
+        <ul><li>Analog signal-path design</li><li>Grounding and layout strategy</li><li>Editable design and manufacturing files</li></ul>
+        <a class="btn btn-ghost svc-cta" href="#contact" data-service="Audio &amp; Analog">Request a quote <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="svc svc-offer">
+        <h3>Wearable &amp; Medical Electronics</h3>
+        <p class="svc-desc">For compact sensing prototypes, biosensors and low-power wearable hardware.</p>
+        <div class="svc-cost"><span>Indicative project investment (USD)</span><strong>$2,000 – $5,000</strong></div>
+        <h4>Typical deliverables</h4>
+        <ul><li>Sensor and power architecture</li><li>Compact PCB and design outputs</li><li>Prototype integration documentation</li></ul>
+        <a class="btn btn-ghost svc-cta" href="#contact" data-service="Wearable &amp; Medical Electronics">Request a quote <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="svc svc-offer">
+        <h3>Complete Electronic Product Development</h3>
+        <p class="svc-desc">For defined products needing coordinated hardware and firmware development.</p>
+        <div class="svc-cost"><span>Indicative project investment (USD)</span><strong>$5,000 – $10,000+</strong></div>
+        <h4>Typical deliverables</h4>
+        <ul><li>System architecture and agreed milestones</li><li>Schematic, PCB and firmware deliverables</li><li>Manufacturing package and prototype support</li></ul>
+        <a class="btn btn-ghost svc-cta" href="#contact" data-service="Complete Electronic Product Development">Request a quote <span aria-hidden="true">→</span></a>
+      </article>
     </div>
+    <p class="svc-pricing-note">All ranges are indicative engineering fees in USD, not fixed quotations. Final scope, milestones and price are agreed after a technical review. Fabrication, components, lab testing and regulatory certification are not included unless explicitly quoted.</p>
   </div>
 </section>
 
@@ -1023,8 +1080,16 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px;background:var(--bg-
           <div class="field"><label>Project Type</label>
             <select id="fType" required>
               <option value="">Select a project type</option>
-              <option>Custom PCB Design</option><option>Embedded Systems</option><option>IoT &amp; Wireless</option>
-              <option>High-Speed / RF PCB</option><option>Audio / Analog</option><option>Wearable / Medical</option><option>Other</option>
+              <option>PCB Redesign &amp; Optimization</option>
+              <option>Custom PCB Design</option>
+              <option>Embedded Systems &amp; Firmware</option>
+              <option>High-Speed &amp; RF PCB</option>
+              <option>Precision Analog &amp; Sensor Electronics</option>
+              <option>IoT &amp; Wireless</option>
+              <option>Audio &amp; Analog</option>
+              <option>Wearable &amp; Medical Electronics</option>
+              <option>Complete Electronic Product Development</option>
+              <option>Other</option>
             </select>
           </div>
           <div class="field"><label>Message</label><textarea id="fMsg" required placeholder="Describe your project, requirements and goals"></textarea></div>
@@ -1326,6 +1391,7 @@ document.querySelectorAll('.faq-item').forEach(item=>{
 });
 
 /* ---------- contact form ---------- */
+document.querySelectorAll('[data-service]').forEach(link => link.addEventListener('click', () => { document.getElementById('fType').value = link.dataset.service; }));
 document.getElementById('contactForm').addEventListener('submit',function(e){
   e.preventDefault();
   const name=document.getElementById('fName').value.trim();
