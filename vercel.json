@@ -1,1 +1,588 @@
-{"cleanUrls":true,"trailingSlash":false}
+{
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/audio-gain-budget.html",
+      "destination": "/blog/audio-gain-budget",
+      "permanent": true
+    },
+    {
+      "source": "/blog/audio-hum.html",
+      "destination": "/blog/audio-hum",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ble-buffer-sizing.html",
+      "destination": "/blog/ble-buffer-sizing",
+      "permanent": true
+    },
+    {
+      "source": "/blog/compute-module-boot.html",
+      "destination": "/blog/compute-module-boot",
+      "permanent": true
+    },
+    {
+      "source": "/blog/connector-clearance.html",
+      "destination": "/blog/connector-clearance",
+      "permanent": true
+    },
+    {
+      "source": "/blog/esp32-offline-storage.html",
+      "destination": "/blog/esp32-offline-storage",
+      "permanent": true
+    },
+    {
+      "source": "/blog/firmware-reset-states.html",
+      "destination": "/blog/firmware-reset-states",
+      "permanent": true
+    },
+    {
+      "source": "/blog/footprint-review.html",
+      "destination": "/blog/footprint-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/impedance-stackup.html",
+      "destination": "/blog/impedance-stackup",
+      "permanent": true
+    },
+    {
+      "source": "/blog/load-cell-drift.html",
+      "destination": "/blog/load-cell-drift",
+      "permanent": true
+    },
+    {
+      "source": "/blog/lorawan-battery-budget.html",
+      "destination": "/blog/lorawan-battery-budget",
+      "permanent": true
+    },
+    {
+      "source": "/blog/obsolete-components.html",
+      "destination": "/blog/obsolete-components",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pcb-layer-count.html",
+      "destination": "/blog/pcb-layer-count",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pcb-quote-checklist.html",
+      "destination": "/blog/pcb-quote-checklist",
+      "permanent": true
+    },
+    {
+      "source": "/blog/power-load-transients.html",
+      "destination": "/blog/power-load-transients",
+      "permanent": true
+    },
+    {
+      "source": "/blog/prototype-handoff.html",
+      "destination": "/blog/prototype-handoff",
+      "permanent": true
+    },
+    {
+      "source": "/blog/reverse-engineering-evidence.html",
+      "destination": "/blog/reverse-engineering-evidence",
+      "permanent": true
+    },
+    {
+      "source": "/blog/rf-connector-launch.html",
+      "destination": "/blog/rf-connector-launch",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ribbon-cable-orientation.html",
+      "destination": "/blog/ribbon-cable-orientation",
+      "permanent": true
+    },
+    {
+      "source": "/blog/stm32-can-debugging.html",
+      "destination": "/blog/stm32-can-debugging",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/expertise.html",
+      "destination": "/expertise",
+      "permanent": true
+    },
+    {
+      "source": "/faq.html",
+      "destination": "/faq",
+      "permanent": true
+    },
+    {
+      "source": "/pricing.html",
+      "destination": "/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/process.html",
+      "destination": "/process",
+      "permanent": true
+    },
+    {
+      "source": "/projects.html",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/projects/24v-power-converter-board.html",
+      "destination": "/projects/24v-power-converter-board",
+      "permanent": true
+    },
+    {
+      "source": "/projects/audio-amplifier-board.html",
+      "destination": "/projects/audio-amplifier-board",
+      "permanent": true
+    },
+    {
+      "source": "/projects/audio-dac-amplifier-pcb.html",
+      "destination": "/projects/audio-dac-amplifier-pcb",
+      "permanent": true
+    },
+    {
+      "source": "/projects/ble-wearable-device.html",
+      "destination": "/projects/ble-wearable-device",
+      "permanent": true
+    },
+    {
+      "source": "/projects/camera-ribbon-adapter.html",
+      "destination": "/projects/camera-ribbon-adapter",
+      "permanent": true
+    },
+    {
+      "source": "/projects/circular-interface-board.html",
+      "destination": "/projects/circular-interface-board",
+      "permanent": true
+    },
+    {
+      "source": "/projects/compact-power-board.html",
+      "destination": "/projects/compact-power-board",
+      "permanent": true
+    },
+    {
+      "source": "/projects/display-control-panel.html",
+      "destination": "/projects/display-control-panel",
+      "permanent": true
+    },
+    {
+      "source": "/projects/dual-coax-interface.html",
+      "destination": "/projects/dual-coax-interface",
+      "permanent": true
+    },
+    {
+      "source": "/projects/ecg-spo2-medical-pcb.html",
+      "destination": "/projects/ecg-spo2-medical-pcb",
+      "permanent": true
+    },
+    {
+      "source": "/projects/esp32-iot-sensor-board.html",
+      "destination": "/projects/esp32-iot-sensor-board",
+      "permanent": true
+    },
+    {
+      "source": "/projects/esp32-s3-smart-scale.html",
+      "destination": "/projects/esp32-s3-smart-scale",
+      "permanent": true
+    },
+    {
+      "source": "/projects/ethernet-i-o-controller.html",
+      "destination": "/projects/ethernet-i-o-controller",
+      "permanent": true
+    },
+    {
+      "source": "/projects/high-speed-embedded-hardware.html",
+      "destination": "/projects/high-speed-embedded-hardware",
+      "permanent": true
+    },
+    {
+      "source": "/projects/jukebox-audio-controller.html",
+      "destination": "/projects/jukebox-audio-controller",
+      "permanent": true
+    },
+    {
+      "source": "/projects/lorawan-sensor-node.html",
+      "destination": "/projects/lorawan-sensor-node",
+      "permanent": true
+    },
+    {
+      "source": "/projects/multiport-carrier-board.html",
+      "destination": "/projects/multiport-carrier-board",
+      "permanent": true
+    },
+    {
+      "source": "/projects/raspberry-pi-cm4-cm5-carrier.html",
+      "destination": "/projects/raspberry-pi-cm4-cm5-carrier",
+      "permanent": true
+    },
+    {
+      "source": "/projects/rf-system-board.html",
+      "destination": "/projects/rf-system-board",
+      "permanent": true
+    },
+    {
+      "source": "/projects/stm32-embedded-controller.html",
+      "destination": "/projects/stm32-embedded-controller",
+      "permanent": true
+    },
+    {
+      "source": "/projects/wireless-module-carrier.html",
+      "destination": "/projects/wireless-module-carrier",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/services/altium-kicad-layout.html",
+      "destination": "/services/altium-kicad-layout",
+      "permanent": true
+    },
+    {
+      "source": "/services/audio-pcb-design.html",
+      "destination": "/services/audio-pcb-design",
+      "permanent": true
+    },
+    {
+      "source": "/services/custom-pcb-design.html",
+      "destination": "/services/custom-pcb-design",
+      "permanent": true
+    },
+    {
+      "source": "/services/electronic-product-development.html",
+      "destination": "/services/electronic-product-development",
+      "permanent": true
+    },
+    {
+      "source": "/services/embedded-firmware.html",
+      "destination": "/services/embedded-firmware",
+      "permanent": true
+    },
+    {
+      "source": "/services/esp32-firmware.html",
+      "destination": "/services/esp32-firmware",
+      "permanent": true
+    },
+    {
+      "source": "/services/iot-wireless.html",
+      "destination": "/services/iot-wireless",
+      "permanent": true
+    },
+    {
+      "source": "/services/multilayer-rf-pcb.html",
+      "destination": "/services/multilayer-rf-pcb",
+      "permanent": true
+    },
+    {
+      "source": "/services/pcb-redesign.html",
+      "destination": "/services/pcb-redesign",
+      "permanent": true
+    },
+    {
+      "source": "/services/pcb-reverse-engineering.html",
+      "destination": "/services/pcb-reverse-engineering",
+      "permanent": true
+    },
+    {
+      "source": "/services/precision-sensor-electronics.html",
+      "destination": "/services/precision-sensor-electronics",
+      "permanent": true
+    },
+    {
+      "source": "/services/raspberry-pi-carrier-board.html",
+      "destination": "/services/raspberry-pi-carrier-board",
+      "permanent": true
+    },
+    {
+      "source": "/services/wearable-electronics.html",
+      "destination": "/services/wearable-electronics",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials.html",
+      "destination": "/testimonials",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog.html"
+    },
+    {
+      "source": "/blog/audio-gain-budget",
+      "destination": "/blog/audio-gain-budget.html"
+    },
+    {
+      "source": "/blog/audio-hum",
+      "destination": "/blog/audio-hum.html"
+    },
+    {
+      "source": "/blog/ble-buffer-sizing",
+      "destination": "/blog/ble-buffer-sizing.html"
+    },
+    {
+      "source": "/blog/compute-module-boot",
+      "destination": "/blog/compute-module-boot.html"
+    },
+    {
+      "source": "/blog/connector-clearance",
+      "destination": "/blog/connector-clearance.html"
+    },
+    {
+      "source": "/blog/esp32-offline-storage",
+      "destination": "/blog/esp32-offline-storage.html"
+    },
+    {
+      "source": "/blog/firmware-reset-states",
+      "destination": "/blog/firmware-reset-states.html"
+    },
+    {
+      "source": "/blog/footprint-review",
+      "destination": "/blog/footprint-review.html"
+    },
+    {
+      "source": "/blog/impedance-stackup",
+      "destination": "/blog/impedance-stackup.html"
+    },
+    {
+      "source": "/blog/load-cell-drift",
+      "destination": "/blog/load-cell-drift.html"
+    },
+    {
+      "source": "/blog/lorawan-battery-budget",
+      "destination": "/blog/lorawan-battery-budget.html"
+    },
+    {
+      "source": "/blog/obsolete-components",
+      "destination": "/blog/obsolete-components.html"
+    },
+    {
+      "source": "/blog/pcb-layer-count",
+      "destination": "/blog/pcb-layer-count.html"
+    },
+    {
+      "source": "/blog/pcb-quote-checklist",
+      "destination": "/blog/pcb-quote-checklist.html"
+    },
+    {
+      "source": "/blog/power-load-transients",
+      "destination": "/blog/power-load-transients.html"
+    },
+    {
+      "source": "/blog/prototype-handoff",
+      "destination": "/blog/prototype-handoff.html"
+    },
+    {
+      "source": "/blog/reverse-engineering-evidence",
+      "destination": "/blog/reverse-engineering-evidence.html"
+    },
+    {
+      "source": "/blog/rf-connector-launch",
+      "destination": "/blog/rf-connector-launch.html"
+    },
+    {
+      "source": "/blog/ribbon-cable-orientation",
+      "destination": "/blog/ribbon-cable-orientation.html"
+    },
+    {
+      "source": "/blog/stm32-can-debugging",
+      "destination": "/blog/stm32-can-debugging.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/expertise",
+      "destination": "/expertise.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq.html"
+    },
+    {
+      "source": "/pricing",
+      "destination": "/pricing.html"
+    },
+    {
+      "source": "/process",
+      "destination": "/process.html"
+    },
+    {
+      "source": "/projects",
+      "destination": "/projects.html"
+    },
+    {
+      "source": "/projects/24v-power-converter-board",
+      "destination": "/projects/24v-power-converter-board.html"
+    },
+    {
+      "source": "/projects/audio-amplifier-board",
+      "destination": "/projects/audio-amplifier-board.html"
+    },
+    {
+      "source": "/projects/audio-dac-amplifier-pcb",
+      "destination": "/projects/audio-dac-amplifier-pcb.html"
+    },
+    {
+      "source": "/projects/ble-wearable-device",
+      "destination": "/projects/ble-wearable-device.html"
+    },
+    {
+      "source": "/projects/camera-ribbon-adapter",
+      "destination": "/projects/camera-ribbon-adapter.html"
+    },
+    {
+      "source": "/projects/circular-interface-board",
+      "destination": "/projects/circular-interface-board.html"
+    },
+    {
+      "source": "/projects/compact-power-board",
+      "destination": "/projects/compact-power-board.html"
+    },
+    {
+      "source": "/projects/display-control-panel",
+      "destination": "/projects/display-control-panel.html"
+    },
+    {
+      "source": "/projects/dual-coax-interface",
+      "destination": "/projects/dual-coax-interface.html"
+    },
+    {
+      "source": "/projects/ecg-spo2-medical-pcb",
+      "destination": "/projects/ecg-spo2-medical-pcb.html"
+    },
+    {
+      "source": "/projects/esp32-iot-sensor-board",
+      "destination": "/projects/esp32-iot-sensor-board.html"
+    },
+    {
+      "source": "/projects/esp32-s3-smart-scale",
+      "destination": "/projects/esp32-s3-smart-scale.html"
+    },
+    {
+      "source": "/projects/ethernet-i-o-controller",
+      "destination": "/projects/ethernet-i-o-controller.html"
+    },
+    {
+      "source": "/projects/high-speed-embedded-hardware",
+      "destination": "/projects/high-speed-embedded-hardware.html"
+    },
+    {
+      "source": "/projects/jukebox-audio-controller",
+      "destination": "/projects/jukebox-audio-controller.html"
+    },
+    {
+      "source": "/projects/lorawan-sensor-node",
+      "destination": "/projects/lorawan-sensor-node.html"
+    },
+    {
+      "source": "/projects/multiport-carrier-board",
+      "destination": "/projects/multiport-carrier-board.html"
+    },
+    {
+      "source": "/projects/raspberry-pi-cm4-cm5-carrier",
+      "destination": "/projects/raspberry-pi-cm4-cm5-carrier.html"
+    },
+    {
+      "source": "/projects/rf-system-board",
+      "destination": "/projects/rf-system-board.html"
+    },
+    {
+      "source": "/projects/stm32-embedded-controller",
+      "destination": "/projects/stm32-embedded-controller.html"
+    },
+    {
+      "source": "/projects/wireless-module-carrier",
+      "destination": "/projects/wireless-module-carrier.html"
+    },
+    {
+      "source": "/services",
+      "destination": "/services.html"
+    },
+    {
+      "source": "/services/altium-kicad-layout",
+      "destination": "/services/altium-kicad-layout.html"
+    },
+    {
+      "source": "/services/audio-pcb-design",
+      "destination": "/services/audio-pcb-design.html"
+    },
+    {
+      "source": "/services/custom-pcb-design",
+      "destination": "/services/custom-pcb-design.html"
+    },
+    {
+      "source": "/services/electronic-product-development",
+      "destination": "/services/electronic-product-development.html"
+    },
+    {
+      "source": "/services/embedded-firmware",
+      "destination": "/services/embedded-firmware.html"
+    },
+    {
+      "source": "/services/esp32-firmware",
+      "destination": "/services/esp32-firmware.html"
+    },
+    {
+      "source": "/services/iot-wireless",
+      "destination": "/services/iot-wireless.html"
+    },
+    {
+      "source": "/services/multilayer-rf-pcb",
+      "destination": "/services/multilayer-rf-pcb.html"
+    },
+    {
+      "source": "/services/pcb-redesign",
+      "destination": "/services/pcb-redesign.html"
+    },
+    {
+      "source": "/services/pcb-reverse-engineering",
+      "destination": "/services/pcb-reverse-engineering.html"
+    },
+    {
+      "source": "/services/precision-sensor-electronics",
+      "destination": "/services/precision-sensor-electronics.html"
+    },
+    {
+      "source": "/services/raspberry-pi-carrier-board",
+      "destination": "/services/raspberry-pi-carrier-board.html"
+    },
+    {
+      "source": "/services/wearable-electronics",
+      "destination": "/services/wearable-electronics.html"
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/testimonials.html"
+    }
+  ]
+}
