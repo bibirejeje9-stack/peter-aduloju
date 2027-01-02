@@ -115,7 +115,7 @@ if(form){
  event.preventDefault()
  const val=id=>field(id).value.trim()
  if(!val('fName')||!val('fMsg'))return alert('Please include your name and project description.')
- location.href='mailto:pettypeterpcbdesign@gmail.com?subject='+encodeURIComponent('Project inquiry | '+val('fType'))+'&body='+encodeURIComponent([val('fName'),val('fEmail'),val('fType'),'',val('fMsg')].join('\n'))
+ location.href='mailto:engrpeteraduloju@gmail.com?subject='+encodeURIComponent('Project inquiry | '+val('fType'))+'&body='+encodeURIComponent([val('fName'),val('fEmail'),val('fType'),'',val('fMsg')].join('\n'))
  })
 }
 const filters=document.querySelectorAll('[data-filter]')

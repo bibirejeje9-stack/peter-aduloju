@@ -54,13 +54,9 @@ section{position:relative;padding:110px 0}
 }
 
 /* ---------- typography ---------- */
-h1,h2,h3,.eyebrow{font-family:var(--sans);letter-spacing:.02em;line-height:1.08;font-weight:700}
-.eyebrow{
-  display:inline-flex;align-items:center;gap:12px;
-  font-family:var(--mono);font-size:12px;font-weight:500;
-  color:var(--cyan);letter-spacing:.24em;text-transform:uppercase;
-}
-.eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,var(--cyan),transparent)}
+h1,h2,h3{font-family:var(--sans);letter-spacing:.02em;line-height:1.08;font-weight:700}
+
+
 .sec-head{max-width:820px;margin-bottom:60px}
 .sec-head h2{font-size:clamp(30px,4.4vw,50px);margin:18px 0 16px}
 .sec-head p{color:var(--txt-dim);font-size:18px;max-width:640px}
@@ -513,8 +509,8 @@ main>section+section{padding-top:36px}
 .proj-visual{background:#070b13}
 .proj-visual img{object-fit:contain}
 .proj-body h2{font-size:21px;letter-spacing:0}
-.proj-body .eyebrow{font:12px var(--mono);color:var(--cyan)}
-.proj-body .eyebrow:before{display:none}
+
+
 .proj-body .proj-view{margin-top:auto;padding-top:12px}
 .reading{max-width:820px;margin:0 auto}
 .reading p,.notes p{font-size:17px;color:var(--txt-dim);margin:12px 0 28px}
@@ -533,3 +529,48 @@ main h1{overflow-wrap:anywhere}
 @media(max-width:1130px){.nav-links,.nav-cta{display:none}.burger{display:flex}}
 @media(max-width:800px){.study,.rate{grid-template-columns:1fr;gap:12px}.filters,.after{justify-content:center}.notes,.reading{text-align:left}.nav{padding:0 15px}.logo{font-size:15px;gap:7px}.hero-copy h1{font-size:clamp(28px,7vw,48px)}.fbtn{padding:9px 12px}.proj-body{align-items:center;text-align:center}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+.logo .brandmark{object-fit:cover;flex:none;width:54px;height:54px}
+.logo{gap:8px;letter-spacing:.09em}
+header{background:rgba(5,6,10,.93)}
+.page-intro,.bio,.deep{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,29%);gap:clamp(30px,5vw,72px);align-items:center}
+.page-intro{margin-bottom:46px}
+.page-intro .sec-head{margin:0;max-width:790px}
+.page-photo{width:100%;height:auto;aspect-ratio:1.25;object-fit:cover;object-position:50% 0;border:1px solid var(--line-strong);border-radius:20px}
+.pose46{object-position:62% top}
+.pose44,.pose38{aspect-ratio:1.1}
+.bio{grid-template-columns:minmax(230px,32%) minmax(0,1fr)}
+.bio .page-photo{aspect-ratio:1}
+.home-block h2,.deep h2{font-size:clamp(29px,3.5vw,44px);letter-spacing:-.025em;line-height:1.14}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:34px}
+.trio article,.deep aside{padding:28px;background:var(--bg-3);border:1px solid var(--line-strong);border-radius:18px}
+.trio article{display:flex;flex-direction:column}
+.trio h3,.deep h3{font-size:22px;line-height:1.25}
+.trio a{margin-top:auto}
+.home-block p,.deep p{font-size:17px;line-height:1.72;color:var(--txt-dim);margin:16px 0 24px}
+.deep{grid-template-columns:1.4fr 1fr;align-items:start;margin-top:54px;padding-top:54px;border-top:1px solid var(--line-strong)}
+.deep h3{color:var(--cyan)}
+.deep aside p{margin-bottom:0}
+.byline{position:relative;width:98px;height:98px;object-fit:cover;object-position:center top;border-radius:50%;margin:0 auto 20px}
+.profile-shot{display:block;overflow:hidden;aspect-ratio:2.23;margin:20px 0;border-radius:12px;background:white}
+.profile-shot img{width:100%;height:auto}
+.peter-contact img{width:114px;height:114px}
+.study>div:first-child{position:sticky;top:105px}
+.notes h2{font-size:20px;line-height:1.25}
+main>section+section.home-block{padding-top:50px}
+@media(max-width:800px){
+ .trio,.bio,.deep,.page-intro{grid-template-columns:1fr}
+ .page-intro .sec-head{margin:auto}
+ .page-photo{width:min(100%,315px);margin:auto}
+ .bio{text-align:center}.deep{text-align:left}
+ .study>div:first-child{position:static}
+ .trio article{padding:22px}
+ .logo .brandmark{width:43px;height:43px}
+ .peter-contact img{width:78px;height:78px}
+ .profile-shot{aspect-ratio:2.23}
+}
+.profile-shot{width:100%;max-width:450px;aspect-ratio:2.55;margin:8px auto 12px}
+.profile-shot img{width:109%;max-width:none}
+.page-intro .pose38,.page-intro .pose44{object-position:center top}
+.home-block .inline-link{font-weight:600}
+@media(min-width:801px){.hero-copy h1{font-size:clamp(42px,4.7vw,66px)}}
+@media(max-width:480px){.contact-card{padding:20px}.btn{white-space:normal}.hero-copy .tagline{letter-spacing:.06em}.logo{font-size:13px}}

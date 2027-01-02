@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ESP32 IoT Sensor Board | Peter Aduloju</title><meta name="description" content="Low-power multi-sensor IoT board for remote environmental monitoring."><link rel="canonical" href="https://peter-aduloju.vercel.app/projects/esp32-iot-sensor-board"><meta property="og:title" content="ESP32 IoT Sensor Board | Peter Aduloju"><meta property="og:description" content="Low-power multi-sensor IoT board for remote environmental monitoring."><meta property="og:url" content="https://peter-aduloju.vercel.app/projects/esp32-iot-sensor-board"><meta property="og:image" content="https://peter-aduloju.vercel.app/proj-iot.jpg"><meta property="og:type" content="website"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/portfolio.css"><script defer src="/portfolio.js"></script></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ESP32 IoT Sensor Board | Peter Aduloju</title><meta name="description" content="Low-power multi-sensor IoT board for remote environmental monitoring."><link rel="canonical" href="https://peter-aduloju.vercel.app/projects/esp32-iot-sensor-board"><meta property="og:title" content="ESP32 IoT Sensor Board | Peter Aduloju"><meta property="og:description" content="Low-power multi-sensor IoT board for remote environmental monitoring."><meta property="og:url" content="https://peter-aduloju.vercel.app/projects/esp32-iot-sensor-board"><meta property="og:image" content="https://peter-aduloju.vercel.app/proj-iot.jpg"><meta property="og:type" content="website"><link rel="icon" href="/brand.png"><link rel="stylesheet" href="/portfolio.css"><script defer src="/portfolio.js"></script></head><body>
 <div class="bg-fx"></div>
 <div class="bg-overlay"></div>
 <div class="grain"></div>
@@ -7,15 +7,7 @@
 <header id="header">
   <nav class="nav">
     <a href="/" class="logo">
-      <span class="mark">
-        <svg viewBox="0 0 40 40" fill="none">
-          <rect x="4" y="4" width="32" height="32" rx="8" stroke="#41e2ff" stroke-width="1.6"/>
-          <path d="M12 20h6M22 20h6M20 12v6M20 22v6" stroke="#41e2ff" stroke-width="2" stroke-linecap="round"/>
-          <circle cx="20" cy="20" r="2.4" fill="#41e2ff"/>
-          <circle cx="12" cy="12" r="1.6" fill="#d9b06a"/><circle cx="28" cy="12" r="1.6" fill="#3da9ff"/>
-          <circle cx="12" cy="28" r="1.6" fill="#3da9ff"/><circle cx="28" cy="28" r="1.6" fill="#d9b06a"/>
-        </svg>
-      </span>
+      <img class="brandmark" src="/brand.webp" alt="" width="56" height="56">
       <b>PETER</b><span> ADULOJU</span>
     </a>
     <ul class="nav-links"><li><a href="/about">About</a></li><li><a href="/services">Services</a></li><li><a href="/projects" aria-current="page">Projects</a></li><li><a href="/process">Process</a></li><li><a href="/expertise">Expertise</a></li><li><a href="/pricing">Pricing</a></li><li><a href="/blog">Blog</a></li></ul>
@@ -24,26 +16,26 @@
   </nav>
 </header>
 <div class="mobile-menu" id="mmenu"><a href="/">Home</a><a href="/about">About</a><a href="/services">Services</a><a href="/projects" aria-current="page">Projects</a><a href="/process">Process</a><a href="/expertise">Expertise</a><a href="/pricing">Pricing</a><a href="/testimonials">Testimonials</a><a href="/blog">Blog</a><a href="/faq">FAQ</a><a href="/contact">Contact</a></div>
-<main><section><div class="container"><div class="sec-head"><span class="eyebrow"><a href="/projects" aria-current="page">← All projects</a> / IoT</span><h1>ESP32 IoT Sensor Board</h1><p>Low-power multi-sensor IoT board for remote environmental monitoring.</p></div><div class="study"><div><a href="/proj-iot.jpg" aria-label="Open full size view 1"><img src="/proj-iot.jpg" alt="ESP32 IoT Sensor Board view 1"></a></div><div class="notes"><div class="proj-tags"><span>ESP32</span><span>BLE</span><span>Wi-Fi</span><span>I²C</span></div><h2>PROJECT OVERVIEW</h2><p>A compact ESP32-based sensing node designed for continuous remote environmental monitoring. It collects temperature, humidity and air-quality data and reports it over Wi-Fi or BLE to a cloud dashboard.</p><h2>ENGINEERING CHALLENGE</h2><p>Balancing low power consumption with reliable, always-on connectivity in a small form factor, while keeping the analog sensor readings accurate and free from digital noise.</p><h2>DESIGN APPROACH</h2><p>Separated the sensitive analog sensor section from the digital/radio domain, used dedicated supply filtering, and optimised sleep-mode duty cycling for the wireless stack.</p><h2>HARDWARE ARCHITECTURE</h2><p>ESP32-S3 MCU, multiple I²C and SPI sensors, battery-management stage, USB-C charging and an antenna-matched 2.4GHz RF section.</p><h2>PCB DESIGN</h2><p>4-layer stackup with solid ground plane, controlled 50Ω RF trace, decoupling on every supply rail and careful placement to keep the antenna clear.</p><h2>FIRMWARE</h2><p>ESP-IDF based, with OTA updates, deep-sleep scheduling, sensor averaging and MQTT/HTTPS reporting to the cloud.</p><h2>MANUFACTURING</h2><p>DFM review, panelised Gerbers, complete BOM with alternates, and pick-and-place files ready for volume assembly.</p><h2>FINAL RESULT</h2><p>A reliable, battery-friendly IoT board that streams live data to the cloud and is ready for production scale-up.</p></div></div><div class="after"><a class="btn btn-ghost" href="/projects" aria-current="page">All projects →</a><a class="btn btn-ghost" href="/projects/stm32-embedded-controller">Next project →</a></div></div></section><section id="casestudy">
+<main><section><div class="container"><div class="sec-head"><a href="/projects" aria-current="page">← All projects</a><h1>ESP32 IoT Sensor Board</h1><p>Low power multi sensor IoT board for remote environmental monitoring.</p></div><div class="study"><div><a href="/proj-iot.jpg" aria-label="Open full size view 1"><img src="/proj-iot.jpg" alt="ESP32 IoT Sensor Board view 1"></a></div><div class="notes"><div class="proj-tags"><span>ESP32</span><span>BLE</span><span>WiFi</span><span>I²C</span></div><h2>PROJECT OVERVIEW</h2><p>A compact ESP32 based sensing node designed for continuous remote environmental monitoring. It collects temperature, humidity and air quality data and reports it over WiFi or BLE to a cloud dashboard.</p><h2>ENGINEERING CHALLENGE</h2><p>Balancing low power consumption with reliable, always on connectivity in a small form factor, while keeping the analog sensor readings accurate and free from digital noise.</p><h2>DESIGN APPROACH</h2><p>Separated the sensitive analog sensor section from the digital/radio domain, used dedicated supply filtering, and optimised sleep mode duty cycling for the wireless stack.</p><h2>HARDWARE ARCHITECTURE</h2><p>ESP32-S3 MCU, multiple I²C and SPI sensors, battery management stage, USB-C charging and an antenna matched 2.4GHz RF section.</p><h2>PCB DESIGN</h2><p>4 layer stackup with solid ground plane, controlled 50Ω RF trace, decoupling on every supply rail and careful placement to keep the antenna clear.</p><h2>FIRMWARE</h2><p>ESP-IDF based, with OTA updates, deep sleep scheduling, sensor averaging and MQTT/HTTPS reporting to the cloud.</p><h2>MANUFACTURING</h2><p>DFM review, panelised Gerbers, complete BOM with alternates, and pick and place files ready for volume assembly.</p></div></div><div class="deep"><div><h2>Timing sensor readings around radio activity</h2><p>Sensor conversion time and connection time draw from the same energy budget. I schedule measurement, buffering, transmission and sleep as distinct states so that a network delay does not force every sensor to stay powered.</p><p>A sleeping bus device can draw current through an active pullup. I review the I²C pullup rail, peripheral enable sequence and GPIO state before sleep. Local storage also needs a rule for retaining unsent readings when the network is unavailable.</p></div><aside><h3>How I would verify the design</h3><p>Record current through an entire reporting cycle including failed connections. Compare sensor readings during quiet periods and radio bursts. Interrupt an upload and verify that the next connection restores the correct timestamp order.</p></aside></div><div class="after"><a class="btn btn-ghost" href="/projects" aria-current="page">All projects →</a><a class="btn btn-ghost" href="/projects/stm32-embedded-controller">Next project →</a></div></div></section><section id="casestudy">
   <div class="container">
     <div class="sec-head">
-      <span class="eyebrow reveal">CASE STUDY</span>
+      
       <h2 class="reveal d1">FROM CONCEPT TO PRODUCTION</h2>
-      <p class="reveal d2">One flagship build, walked through the full engineering journey — from requirements to production documentation.</p>
+      <p class="reveal d2">One flagship build, walked through the full engineering journey, from requirements to production documentation.</p>
     </div>
     <div class="case reveal">
-      <div class="case-visual"><img src="/proj-iot.jpg" alt="ESP32 IoT Sensor Board — featured project" loading="lazy"></div>
+      <div class="case-visual"><img src="/proj-iot.jpg" alt="ESP32 IoT Sensor Board | featured project" loading="lazy"></div>
       <div class="case-head">
         <div>
-          <span class="eyebrow">FEATURED PROJECT</span>
+          
           <h2>ESP32 IoT Sensor Board</h2>
-          <p>This flagship build takes a complete connected sensing platform from concept through schematic, layout, firmware, prototype, validation and manufacturing — engineered as one integrated system.</p>
+          <p>This flagship build takes a complete connected sensing platform from concept through schematic, layout, firmware, prototype, validation and manufacturing, engineered as one integrated system.</p>
         </div>
         <div class="case-specs">
           <div><b>MCU</b>ESP32-S3</div>
-          <div><b>Connectivity</b>Wi-Fi · BLE</div>
+          <div><b>Connectivity</b>WiFi · BLE</div>
           <div><b>Power</b>Battery + USB-C</div>
-          <div><b>PCB</b>4-layer</div>
+          <div><b>PCB</b>4 layer</div>
           <div><b>Key interfaces</b>I²C · SPI · UART</div>
           <div><b>Sensors</b>Temp · Humidity</div>
           <div><b>Firmware</b>ESP-IDF</div>
@@ -52,33 +44,33 @@
       </div>
       <div class="timeline" id="timeline">
         <div class="tl-stage" data-step="0"><span class="tl-dot"></span><div class="tl-num">01</div>
-          <div><h4>REQUIREMENTS</h4><p>Define target application, power budget, interfaces and mechanical constraints — agreeing on what the board must reliably do.</p></div></div>
+          <div><h4>REQUIREMENTS</h4><p>Define target application, power budget, interfaces and mechanical constraints, agreeing on what the board must reliably do.</p></div></div>
         <div class="tl-stage" data-step="1"><span class="tl-dot"></span><div class="tl-num">02</div>
           <div><h4>SYSTEM ARCHITECTURE</h4><p>Define the MCU, sensor bus, power strategy and communication interface as a single coherent block diagram.</p></div></div>
         <div class="tl-stage" data-step="2"><span class="tl-dot"></span><div class="tl-num">03</div>
           <div><h4>SCHEMATIC</h4><p>Develop and review the complete electrical design, with decoupling, protection and clear designators.</p></div></div>
         <div class="tl-stage" data-step="3"><span class="tl-dot"></span><div class="tl-num">04</div>
-          <div><h4>PCB LAYOUT</h4><p>Placement, routing, grounding and DFM review against the 4-layer, controlled-impedance stackup.</p></div></div>
+          <div><h4>PCB LAYOUT</h4><p>Placement, routing, grounding and DFM review against the 4 layer, controlled impedance stackup.</p></div></div>
         <div class="tl-stage" data-step="4"><span class="tl-dot"></span><div class="tl-num">05</div>
-          <div><h4>FIRMWARE</h4><p>ESP-IDF firmware with deep-sleep scheduling, sensor averaging and secure OTA updates.</p></div></div>
+          <div><h4>FIRMWARE</h4><p>ESP-IDF firmware with deep sleep scheduling, sensor averaging and secure OTA updates.</p></div></div>
         <div class="tl-stage" data-step="5"><span class="tl-dot"></span><div class="tl-num">06</div>
-          <div><h4>PROTOTYPE</h4><p>Built and brought-up a first prototype, verifying power, sensors and connectivity on the bench.</p></div></div>
+          <div><h4>PROTOTYPE</h4><p>Built and brought up a first prototype, verifying power, sensors and connectivity on the bench.</p></div></div>
         <div class="tl-stage" data-step="6"><span class="tl-dot"></span><div class="tl-num">07</div>
           <div><h4>VALIDATION</h4><p>Validated power draw, range and data accuracy against the original requirements.</p></div></div>
         <div class="tl-stage" data-step="7"><span class="tl-dot"></span><div class="tl-num">08</div>
-          <div><h4>MANUFACTURING</h4><p>Prepared Gerbers, BOM, pick-and-place and assembly files for production.</p></div></div>
+          <div><h4>MANUFACTURING</h4><p>Prepared Gerbers, BOM, pick and place and assembly files for production.</p></div></div>
       </div>
     </div>
   </div>
 </section><section id="cta">
   <div class="container">
-    <div class="cta-band reveal">
-      <span class="eyebrow" style="justify-content:center">NEXT STEP</span>
-      <h2>READY TO BUILD YOUR NEXT ELECTRONIC PRODUCT?</h2>
-      <p>Have a PCB, embedded hardware or IoT project in development? Let's turn your requirements into a reliable engineering solution.</p>
+    <div class="cta-band reveal"><img class="byline" src="/peter/45.webp" loading="lazy" alt="Peter Aduloju">
+      
+      <h2>Planning a similar board?</h2>
+      <p>Send me your interface requirements, power source and mechanical limits. I’ll review how they affect the design.</p>
       <div class="hero-ctas" style="justify-content:center">
         <a href="/contact" class="btn btn-gold" >REQUEST A QUOTE <span class="arrow">→</span></a>
-        <a href="mailto:pettypeterpcbdesign@gmail.com" class="btn btn-ghost" data-email-link>DISCUSS YOUR PROJECT</a>
+        <a href="mailto:engrpeteraduloju@gmail.com" class="btn btn-ghost" data-email-link>DISCUSS YOUR PROJECT</a>
       </div>
       <div class="smallline">PCB Design • Embedded Systems • Firmware • Product Development</div>
     </div>
@@ -87,13 +79,13 @@
   <div class="container">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a href="/" class="logo"><span class="mark"><svg viewBox="0 0 40 40" fill="none"><rect x="4" y="4" width="32" height="32" rx="8" stroke="#41e2ff" stroke-width="1.6"/><path d="M6 20h8M22 20h8M20 12v6M20 22v6" stroke="#41e2ff" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="20" r="2.4" fill="#41e2ff"/></svg></span><b>PETER</b><span> ADULOJU</span></a>
-        <p>Professional PCB design and embedded systems engineering — building reliable hardware from concept to production.</p>
+        <a href="/" class="logo"><img class="brandmark" src="/brand.webp" alt="" width="56" height="56"><b>PETER</b><span> ADULOJU</span></a>
+        <p>PCB design and embedded firmware by Peter Aduloju. Based in Nigeria and available for remote projects.</p>
         <div class="footline">PCB DESIGN &amp; EMBEDDED SYSTEMS ENGINEERING</div>
       </div>
       <div class="foot-col"><h4>Site</h4><a href="/about">About</a><a href="/services">Services</a><a href="/projects" aria-current="page">Projects</a><a href="/process">Process</a><a href="/expertise">Expertise</a><a href="/pricing">Pricing</a><a href="/testimonials">Testimonials</a><a href="/blog">Blog</a><a href="/faq">FAQ</a><a href="/contact">Contact</a></div>
       <div class="foot-col"><h4>Contact</h4>
-        <a href="https://www.fiverr.com/thorne_delvies/" data-fiverr-link target="_blank" rel="noopener">Fiverr</a><a href="mailto:pettypeterpcbdesign@gmail.com" data-email-link>Email</a><a href="http://upwork.com/freelancers/~01a14a16e7f559af32" data-upwork-link target="_blank" rel="noopener">Upwork</a></div>
+        <a href="https://www.fiverr.com/dr_salesgen" data-fiverr-link target="_blank" rel="noopener">Fiverr</a><a href="mailto:engrpeteraduloju@gmail.com" data-email-link>Email</a><a href="https://www.linkedin.com/in/engrpeteraduloju/" data-linkedin-link target="_blank" rel="noopener">LinkedIn</a></div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year"></span> PETER ADULOJU. All rights reserved.</span>
