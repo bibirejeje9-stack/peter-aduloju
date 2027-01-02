@@ -1,0 +1,155 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Engineering Process | Peter Aduloju</title><meta name="description" content="Follow a project from discovery and architecture through layout and manufacturing handoff."><link rel="canonical" href="https://peter-aduloju.vercel.app/process"><meta property="og:title" content="Engineering Process | Peter Aduloju"><meta property="og:description" content="Follow a project from discovery and architecture through layout and manufacturing handoff."><meta property="og:url" content="https://peter-aduloju.vercel.app/process"><meta property="og:image" content="https://peter-aduloju.vercel.app/peter/46.webp"><meta property="og:type" content="website"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/portfolio.css"><script defer src="/portfolio.js"></script></head><body>
+<div class="bg-fx"></div>
+<div class="bg-overlay"></div>
+<div class="grain"></div>
+
+<!-- ============ NAV ============ -->
+<header id="header">
+  <nav class="nav">
+    <a href="/" class="logo">
+      <span class="mark">
+        <svg viewBox="0 0 40 40" fill="none">
+          <rect x="4" y="4" width="32" height="32" rx="8" stroke="#41e2ff" stroke-width="1.6"/>
+          <path d="M12 20h6M22 20h6M20 12v6M20 22v6" stroke="#41e2ff" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="20" cy="20" r="2.4" fill="#41e2ff"/>
+          <circle cx="12" cy="12" r="1.6" fill="#d9b06a"/><circle cx="28" cy="12" r="1.6" fill="#3da9ff"/>
+          <circle cx="12" cy="28" r="1.6" fill="#3da9ff"/><circle cx="28" cy="28" r="1.6" fill="#d9b06a"/>
+        </svg>
+      </span>
+      <b>PETER</b><span> ADULOJU</span>
+    </a>
+    <ul class="nav-links"><li><a href="/about">About</a></li><li><a href="/services">Services</a></li><li><a href="/projects">Projects</a></li><li><a href="/process" aria-current="page">Process</a></li><li><a href="/expertise">Expertise</a></li><li><a href="/pricing">Pricing</a></li><li><a href="/blog">Blog</a></li></ul>
+    <a href="/contact" class="btn btn-primary btn-sm nav-cta">START A PROJECT</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<div class="mobile-menu" id="mmenu"><a href="/">Home</a><a href="/about">About</a><a href="/services">Services</a><a href="/projects">Projects</a><a href="/process" aria-current="page">Process</a><a href="/expertise">Expertise</a><a href="/pricing">Pricing</a><a href="/testimonials">Testimonials</a><a href="/blog">Blog</a><a href="/faq">FAQ</a><a href="/contact">Contact</a></div>
+<main><section id="process">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow reveal">PROCESS</span>
+      <h1 class="reveal d1">FROM IDEA TO WORKING HARDWARE</h1>
+      <p class="reveal d2">A structured engineering process designed to reduce risk and accelerate development.</p>
+    </div>
+    <div class="pcb-scene">
+      <div class="pcb-wrap">
+        <div class="pcb-glow"></div>
+        <div class="pcb" id="pcb3d">
+          <!-- Animated PCB board visual -->
+          <svg viewBox="0 0 520 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0d1624"/><stop offset="1" stop-color="#070b12"/>
+              </linearGradient>
+              <linearGradient id="tr" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#3da9ff"/><stop offset="1" stop-color="#41e2ff"/>
+              </linearGradient>
+              <filter id="g" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="2.2"/>
+              </filter>
+            </defs>
+            <!-- board -->
+            <rect x="40" y="40" width="440" height="340" rx="14" fill="url(#bd)" stroke="#1c2938" stroke-width="2"/>
+            <!-- mounting holes -->
+            <circle cx="62" cy="62" r="9" fill="#05080e" stroke="#3a4a5e" stroke-width="2"/>
+            <circle cx="458" cy="62" r="9" fill="#05080e" stroke="#3a4a5e" stroke-width="2"/>
+            <circle cx="62" cy="358" r="9" fill="#05080e" stroke="#3a4a5e" stroke-width="2"/>
+            <circle cx="458" cy="358" r="9" fill="#05080e" stroke="#3a4a5e" stroke-width="2"/>
+            <!-- ground pour grid -->
+            <g opacity="0.5" stroke="#1c2b3d" stroke-width="1">
+              <line x1="40" y1="120" x2="480" y2="120"/><line x1="40" y1="200" x2="480" y2="200"/><line x1="40" y1="280" x2="480" y2="280"/>
+              <line x1="120" y1="40" x2="120" y2="380"/><line x1="200" y1="40" x2="200" y2="380"/><line x1="280" y1="40" x2="280" y2="380"/><line x1="360" y1="40" x2="360" y2="380"/>
+            </g>
+            <!-- traces (animated pulses) -->
+            <g class="trace-pulse">
+              <path d="M120 100 H200 L260 160 H380" stroke="url(#tr)" stroke-width="2" fill="none" opacity="0.9"/>
+              <path d="M120 300 H260 L320 240 H440" stroke="url(#tr)" stroke-width="2" fill="none" opacity="0.7"/>
+              <path d="M160 40 V120 L220 160" stroke="#41e2ff" stroke-width="1.6" fill="none" opacity="0.6"/>
+              <path d="M440 160 H360 V240 H300" stroke="#41e2ff" stroke-width="1.6" fill="none" opacity="0.6"/>
+              <path d="M260 340 V260" stroke="url(#tr)" stroke-width="1.6" fill="none" opacity="0.7"/>
+            </g>
+            <!-- moving signal pulses -->
+            <g class="trace-pulse">
+              <circle r="3" fill="#41e2ff" filter="url(#g)">
+                <animateMotion dur="3s" repeatCount="indefinite" path="M120 80 H200 V60 H380"/>
+              </circle>
+              <circle r="3" fill="#3da9ff" filter="url(#g)">
+                <animateMotion dur="4s" repeatCount="indefinite" path="M120 300 H260 V240 H440"/>
+              </circle>
+              <circle r="2.6" fill="#41e2ff" filter="url(#g)">
+                <animateMotion dur="2.6s" repeatCount="indefinite" path="M180 340 V220"/>
+              </circle>
+            </g>
+            <!-- IC packages -->
+            <g>
+              <rect x="60" y="130" width="40" height="40" rx="3" fill="#141f30" stroke="#33465c" stroke-width="1.5"/>
+              <circle cx="70" cy="140" r="2.5" fill="#d9b06a"/>
+              <rect x="232" y="90" width="70" height="52" rx="3" fill="#0f1822" stroke="#3a4a5e" stroke-width="1.5"/>
+              <g stroke="#33465c" stroke-width="1.2">
+                <line x1="232" y1="102" x2="210" y2="102"/><line x1="232" y1="118" x2="210" y2="118"/><line x1="232" y1="134" x2="210" y2="134"/>
+                <line x1="302" y1="102" x2="324" y2="102"/><line x1="302" y1="118" x2="324" y2="118"/><line x1="302" y1="134" x2="324" y2="134"/>
+              </g>
+              <circle cx="241" cy="118" r="2" fill="#3da9ff"/>
+            </g>
+            <!-- SMD resistors / caps -->
+            <g fill="#0e1720" stroke="#2c3e52" stroke-width="1.2">
+              <rect x="60" y="252" width="18" height="10" rx="2"/><rect x="96" y="252" width="18" height="10" rx="2"/>
+              <rect x="132" y="252" width="18" height="10" rx="2"/><rect x="252" y="252" width="18" height="10" rx="2"/>
+              <rect x="288" y="252" width="18" height="10" rx="2"/><rect x="324" y="252" width="18" height="10" rx="2"/>
+              <rect x="360" y="288" width="18" height="10" rx="2"/><rect x="396" y="288" width="18" height="10" rx="2"/>
+              <rect x="196" y="140" width="16" height="24" rx="3"/><rect x="196" y="176" width="16" height="24" rx="3"/>
+            </g>
+            <!-- connectors -->
+            <rect x="60" y="176" width="24" height="56" rx="3" fill="#0b141d" stroke="#41e2ff" stroke-width="1.4" opacity="0.9"/>
+            <rect x="432" y="240" width="16" height="80" rx="3" fill="#0b141d" stroke="#3da9ff" stroke-width="1.4" opacity="0.9"/>
+            <rect x="408" y="96" width="40" height="18" rx="3" fill="#0b141d" stroke="#3a4a5e" stroke-width="1.4"/>
+            <!-- silkscreen labels -->
+            <g font-family="monospace" font-size="8" fill="#d9b06a" opacity="0.7">
+              <text x="70" y="150">J1</text><text x="238" y="156">MCU</text><text x="66" y="282">R1</text>
+              <text x="420" y="250">PWR</text><text x="250" y="274">RF</text>
+            </g>
+            <text x="272" y="52" font-family="monospace" font-size="9" fill="#41e2ff" opacity="0.5">PETER ADULOJU · PCB</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="proc-grid">
+      <div class="proc reveal"><div class="big">01</div><h3>DISCOVERY</h3><p>Understand requirements, constraints, interfaces, mechanical requirements and target application.</p></div>
+      <div class="proc reveal d1"><div class="big">02</div><h3>ARCHITECTURE</h3><p>Define system architecture, components, power strategy and communication interfaces.</p></div>
+      <div class="proc reveal d2"><div class="big">03</div><h3>SCHEMATIC</h3><p>Develop and review the electrical design.</p></div>
+      <div class="proc reveal"><div class="big">04</div><h3>PCB LAYOUT</h3><p>Placement, routing, grounding, stackup, signal integrity and DFM.</p></div>
+      <div class="proc reveal d1"><div class="big">05</div><h3>FIRMWARE &amp; PROTOTYPE</h3><p>Develop embedded firmware and support hardware bring-up and testing.</p></div>
+      <div class="proc reveal d2"><div class="big">06</div><h3>PRODUCTION</h3><p>Prepare Gerbers, BOM, pick-and-place and manufacturing-ready files.</p></div>
+    </div>
+  </div>
+</section><section id="cta">
+  <div class="container">
+    <div class="cta-band reveal">
+      <span class="eyebrow" style="justify-content:center">NEXT STEP</span>
+      <h2>READY TO BUILD YOUR NEXT ELECTRONIC PRODUCT?</h2>
+      <p>Have a PCB, embedded hardware or IoT project in development? Let's turn your requirements into a reliable engineering solution.</p>
+      <div class="hero-ctas" style="justify-content:center">
+        <a href="/contact" class="btn btn-gold" >REQUEST A QUOTE <span class="arrow">→</span></a>
+        <a href="mailto:pettypeterpcbdesign@gmail.com" class="btn btn-ghost" data-email-link>DISCUSS YOUR PROJECT</a>
+      </div>
+      <div class="smallline">PCB Design • Embedded Systems • Firmware • Product Development</div>
+    </div>
+  </div>
+</section></main><footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="/" class="logo"><span class="mark"><svg viewBox="0 0 40 40" fill="none"><rect x="4" y="4" width="32" height="32" rx="8" stroke="#41e2ff" stroke-width="1.6"/><path d="M6 20h8M22 20h8M20 12v6M20 22v6" stroke="#41e2ff" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="20" r="2.4" fill="#41e2ff"/></svg></span><b>PETER</b><span> ADULOJU</span></a>
+        <p>Professional PCB design and embedded systems engineering — building reliable hardware from concept to production.</p>
+        <div class="footline">PCB DESIGN &amp; EMBEDDED SYSTEMS ENGINEERING</div>
+      </div>
+      <div class="foot-col"><h4>Site</h4><a href="/about">About</a><a href="/services">Services</a><a href="/projects">Projects</a><a href="/process" aria-current="page">Process</a><a href="/expertise">Expertise</a><a href="/pricing">Pricing</a><a href="/testimonials">Testimonials</a><a href="/blog">Blog</a><a href="/faq">FAQ</a><a href="/contact">Contact</a></div>
+      <div class="foot-col"><h4>Contact</h4>
+        <a href="https://www.fiverr.com/thorne_delvies/" data-fiverr-link target="_blank" rel="noopener">Fiverr</a><a href="mailto:pettypeterpcbdesign@gmail.com" data-email-link>Email</a><a href="http://upwork.com/freelancers/~01a14a16e7f559af32" data-upwork-link target="_blank" rel="noopener">Upwork</a></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> PETER ADULOJU. All rights reserved.</span>
+      <span>Engineering reliable hardware from concept to production.</span>
+    </div>
+  </div>
+</footer></body></html>
