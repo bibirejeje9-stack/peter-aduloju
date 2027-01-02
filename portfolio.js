@@ -3,6 +3,7 @@ if(location.pathname==='/'&&location.hash){
  if(Object.hasOwn(map,old))location.replace('/'+map[old])
 }
 /* ---------- scroll reveals ---------- */
+if('IntersectionObserver' in window)document.documentElement.classList.add('motion')
 const revealObserver=new IntersectionObserver((entries)=>{
   entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); revealObserver.unobserve(en.target); } });
 },{threshold:.12});
