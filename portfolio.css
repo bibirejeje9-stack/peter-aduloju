@@ -195,7 +195,7 @@ header.scrolled{background:rgba(5,6,10,.78);backdrop-filter:blur(14px);-webkit-b
 .svc-cost{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0;display:flex;flex-direction:column;gap:5px}
 .svc-cost span{font-size:11px;font-weight:600;color:var(--txt-muted)}
 .svc-cost strong{color:var(--cyan);font-size:clamp(19px,2vw,24px);line-height:1.3;letter-spacing:-.03em}
-.svc-offer h4{font-size:13px;color:var(--txt);margin:0}
+.svc-offer .del-label{font-size:13px;color:var(--txt);margin:0}
 .svc-offer ul{list-style:none;display:grid;gap:7px;margin:0 0 6px;padding:0;font-size:13px;color:var(--txt-muted);line-height:1.45}
 .svc-offer li{display:flex;gap:8px;align-items:baseline}.svc-offer li::before{content:'✓';color:var(--ok);flex:none}
 .svc-offer .svc-cta{margin-top:auto;width:100%;justify-content:center;text-align:center}
@@ -248,7 +248,7 @@ header.scrolled{background:rgba(5,6,10,.78);backdrop-filter:blur(14px);-webkit-b
 .tl-dot{position:absolute;left:25px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--line-strong);z-index:2;transition:.4s}
 .tl-stage.active .tl-dot{background:var(--cyan);border-color:var(--cyan);box-shadow:0 0 16px var(--cyan)}
 .tl-stage:not(.active){opacity:.45;transition:.4s}
-.tl-stage h4{font-size:17px;margin-bottom:6px}
+.tl-stage h3{font-size:17px;margin-bottom:6px}
 .tl-stage p{font-size:14px;color:var(--txt-dim);max-width:640px}
 
 /* ---------- process ---------- */
@@ -256,15 +256,15 @@ header.scrolled{background:rgba(5,6,10,.78);backdrop-filter:blur(14px);-webkit-b
 .proc{position:relative;border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--bg-3);transition:.4s}
 .proc:hover{border-color:var(--cyan)}
 .proc .big{font:800 40px var(--sans);color:transparent;-webkit-text-stroke:1px rgba(140,170,210,.35);line-height:1}
-.proc h3{font-size:18px;margin:14px 0 8px}
+.proc h2{font-size:18px;margin:14px 0 8px}
 .proc p{font-size:14px;color:var(--txt-dim)}
 .proc-connector{position:absolute;top:34px;right:-18px;color:var(--line-strong);font-size:20px;z-index:2}
 
 /* ---------- expertise wall ---------- */
 .ex-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .ex-col{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:linear-gradient(180deg,rgba(255,255,255,.02),transparent)}
-.ex-col h3{font:600 12px var(--mono);color:var(--gold);letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px;display:flex;align-items:center;gap:10px}
-.ex-col h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.ex-col h2{font:600 12px var(--mono);color:var(--gold);letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.ex-col h2::after{content:"";flex:1;height:1px;background:var(--line)}
 .ex-list{display:flex;flex-wrap:wrap;gap:9px}
 .ex-item{font:500 13px var(--mono);color:var(--txt);padding:8px 14px;border-radius:8px;background:rgba(140,170,210,.05);
   border:1px solid var(--line);cursor:default;transition:.28s;position:relative;overflow:hidden}
@@ -343,14 +343,14 @@ header.scrolled{background:rgba(5,6,10,.78);backdrop-filter:blur(14px);-webkit-b
 /* ---------- contact ---------- */
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px}
 .contact-card{border:1px solid var(--line);border-radius:var(--radius);padding:30px;background:var(--bg-3);margin-bottom:18px;display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
-.contact-card h3{display:flex;align-items:center;gap:12px;font-size:18px;justify-content:center}
-.contact-card h3 .ic{width:38px;height:38px;border-radius:9px;background:rgba(61,169,255,.08);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--cyan);flex:none}
-.contact-card h3 .ic img{width:26px;height:26px;object-fit:contain}
-.contact-card h3 .ic-up{background:transparent;border-color:transparent}
-.contact-card h3 .ic svg{width:19px;height:19px}
+.contact-card h2{display:flex;align-items:center;gap:12px;font-size:18px;justify-content:center}
+.contact-card h2 .ic{width:38px;height:38px;border-radius:9px;background:rgba(61,169,255,.08);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--cyan);flex:none}
+.contact-card h2 .ic img{width:26px;height:26px;object-fit:contain}
+.contact-card h2 .ic-up{background:transparent;border-color:transparent}
+.contact-card h2 .ic svg{width:19px;height:19px}
 .contact-card p{color:var(--txt-dim);font-size:14px}
 .form{border:1px solid var(--line);border-radius:var(--radius);padding:34px;background:var(--bg-3)}
-.form h3{font-size:20px;margin-bottom:20px}
+.form h2{font-size:20px;margin-bottom:20px}
 .field{margin-bottom:16px}
 .field label{display:block;font:600 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--txt-dim);margin-bottom:8px}
 .field input,.field select,.field textarea{width:100%;background:rgba(140,170,210,.05);border:1px solid var(--line);border-radius:10px;
@@ -370,7 +370,7 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px;background:var(--bg-
 .foot-brand{display:flex;flex-direction:column;align-items:center;text-align:center}
 .foot-brand p{color:var(--txt-dim);font-size:14px;max-width:320px}
 .foot-brand .footline{font:600 12px var(--mono);color:var(--gold);letter-spacing:.1em;margin-top:18px;text-transform:uppercase}
-.foot-col h4{font:600 12px var(--mono);color:var(--txt-dim);letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+.foot-col h2{font:600 12px var(--mono);color:var(--txt-dim);letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
 .foot-col a{display:block;color:var(--txt-dim);font-size:14px;padding:5px 0;transition:color .25s}
 .foot-col a:hover{color:var(--cyan)}
 .foot-bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
@@ -475,7 +475,7 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px;background:var(--bg-
   .metric-card{display:flex;flex-direction:column;align-items:center;text-align:center}
   .svc-ico{margin:0 auto 18px}
   .ex-grid>div,.foot-col,.faq-item,.case-specs div{display:flex;flex-direction:column;align-items:center;text-align:center}
-  .ex-grid .ex-title,.ex-grid h3,.foot-col h4{text-align:center}
+  .ex-grid .ex-title,.ex-grid h3,.foot-col h2{text-align:center}
   .svc-card .svc-icon{justify-content:center;margin:0 auto 18px}
   .proc-step{justify-content:center}
   .metric-card,.stat-item{justify-content:center}
