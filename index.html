@@ -516,6 +516,21 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px;background:var(--bg-
   .proj-view{justify-content:center;display:inline-flex}
   .proj-visual .proj-cat{left:50%;transform:translateX(-50%);top:14px}
 }
+
+.bench,.studio{margin:0 auto;position:relative;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--graphite);width:100%;min-width:0}
+.bench img,.studio img{display:block;width:100%;height:auto}
+.bench img{aspect-ratio:1.12;object-fit:cover;object-position:60% top}
+.bench figcaption{position:absolute;inset:auto 0 0;padding:54px 24px 20px;background:linear-gradient(transparent,#060e1aee);color:white;font:500 16px var(--mono)}
+.studio{max-width:348px}
+.studio>div,.peter-contact{display:flex;align-items:center;gap:16px}
+.studio>div{justify-content:space-between;padding:5px 12px;color:var(--cyan);font:13px var(--mono)}
+.studio button{background:none;border:0;color:white;cursor:pointer;font-size:24px;width:46px;height:46px}
+.studio button:hover,.studio button:focus-visible{color:var(--cyan);background:#ffffff12;border-radius:50%}
+.peter-contact{margin-bottom:24px;color:var(--txt-dim);font-size:14px;text-align:left}
+.peter-contact strong{color:white;font-size:19px}
+.peter-contact img{flex:none;border-radius:50%;object-fit:cover;object-position:center top;border:1px solid var(--line)}
+#process .pcb-scene{width:min(100%,340px);margin:0 auto 32px}
+@media(max-width:1024px){.bench{order:-1;max-width:560px}.bench img{aspect-ratio:16/9}.bench figcaption{padding:28px 14px 10px;font-size:14px}}
 </style>
 </head>
 <body>
@@ -579,88 +594,10 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px;background:var(--bg-
       </div>
     </div>
 
-    <div class="pcb-scene">
-      <div class="pcb-wrap">
-        <div class="pcb-glow"></div>
-        <div class="pcb" id="pcb3d">
-          <!-- Animated PCB board visual -->
-          <svg viewBox="0 0 520 420" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#0d1624"/><stop offset="1" stop-color="#070b12"/>
-              </linearGradient>
-              <linearGradient id="tr" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0" stop-color="#3da9ff"/><stop offset="1" stop-color="#41e2ff"/>
-              </linearGradient>
-              <filter id="g" x="-50%" y="-50%" width="200%" height="200%">
-                <feGaussianBlur stdDeviation="2.2"/>
-              </filter>
-            </defs>
-            <!-- board -->
-            <rect x="40" y="40" width="440" height="340" rx="14" fill="url(#bd)" stroke="#1c2938" stroke-width="2"/>
-            <!-- mounting holes -->
-            <circle cx="62" cy="62" r="9" fill="#05080e" stroke="#3a4a5e" stroke-width="2"/>
-            <circle cx="458" cy="62" r="9" fill="#05080e" stroke="#3a4a5e" stroke-width="2"/>
-            <circle cx="62" cy="358" r="9" fill="#05080e" stroke="#3a4a5e" stroke-width="2"/>
-            <circle cx="458" cy="358" r="9" fill="#05080e" stroke="#3a4a5e" stroke-width="2"/>
-            <!-- ground pour grid -->
-            <g opacity="0.5" stroke="#1c2b3d" stroke-width="1">
-              <line x1="40" y1="120" x2="480" y2="120"/><line x1="40" y1="200" x2="480" y2="200"/><line x1="40" y1="280" x2="480" y2="280"/>
-              <line x1="120" y1="40" x2="120" y2="380"/><line x1="200" y1="40" x2="200" y2="380"/><line x1="280" y1="40" x2="280" y2="380"/><line x1="360" y1="40" x2="360" y2="380"/>
-            </g>
-            <!-- traces (animated pulses) -->
-            <g class="trace-pulse">
-              <path d="M120 100 H200 L260 160 H380" stroke="url(#tr)" stroke-width="2" fill="none" opacity="0.9"/>
-              <path d="M120 300 H260 L320 240 H440" stroke="url(#tr)" stroke-width="2" fill="none" opacity="0.7"/>
-              <path d="M160 40 V120 L220 160" stroke="#41e2ff" stroke-width="1.6" fill="none" opacity="0.6"/>
-              <path d="M440 160 H360 V240 H300" stroke="#41e2ff" stroke-width="1.6" fill="none" opacity="0.6"/>
-              <path d="M260 340 V260" stroke="url(#tr)" stroke-width="1.6" fill="none" opacity="0.7"/>
-            </g>
-            <!-- moving signal pulses -->
-            <g class="trace-pulse">
-              <circle r="3" fill="#41e2ff" filter="url(#g)">
-                <animateMotion dur="3s" repeatCount="indefinite" path="M120 80 H200 V60 H380"/>
-              </circle>
-              <circle r="3" fill="#3da9ff" filter="url(#g)">
-                <animateMotion dur="4s" repeatCount="indefinite" path="M120 300 H260 V240 H440"/>
-              </circle>
-              <circle r="2.6" fill="#41e2ff" filter="url(#g)">
-                <animateMotion dur="2.6s" repeatCount="indefinite" path="M180 340 V220"/>
-              </circle>
-            </g>
-            <!-- IC packages -->
-            <g>
-              <rect x="60" y="130" width="40" height="40" rx="3" fill="#141f30" stroke="#33465c" stroke-width="1.5"/>
-              <circle cx="70" cy="140" r="2.5" fill="#d9b06a"/>
-              <rect x="232" y="90" width="70" height="52" rx="3" fill="#0f1822" stroke="#3a4a5e" stroke-width="1.5"/>
-              <g stroke="#33465c" stroke-width="1.2">
-                <line x1="232" y1="102" x2="210" y2="102"/><line x1="232" y1="118" x2="210" y2="118"/><line x1="232" y1="134" x2="210" y2="134"/>
-                <line x1="302" y1="102" x2="324" y2="102"/><line x1="302" y1="118" x2="324" y2="118"/><line x1="302" y1="134" x2="324" y2="134"/>
-              </g>
-              <circle cx="241" cy="118" r="2" fill="#3da9ff"/>
-            </g>
-            <!-- SMD resistors / caps -->
-            <g fill="#0e1720" stroke="#2c3e52" stroke-width="1.2">
-              <rect x="60" y="252" width="18" height="10" rx="2"/><rect x="96" y="252" width="18" height="10" rx="2"/>
-              <rect x="132" y="252" width="18" height="10" rx="2"/><rect x="252" y="252" width="18" height="10" rx="2"/>
-              <rect x="288" y="252" width="18" height="10" rx="2"/><rect x="324" y="252" width="18" height="10" rx="2"/>
-              <rect x="360" y="288" width="18" height="10" rx="2"/><rect x="396" y="288" width="18" height="10" rx="2"/>
-              <rect x="196" y="140" width="16" height="24" rx="3"/><rect x="196" y="176" width="16" height="24" rx="3"/>
-            </g>
-            <!-- connectors -->
-            <rect x="60" y="176" width="24" height="56" rx="3" fill="#0b141d" stroke="#41e2ff" stroke-width="1.4" opacity="0.9"/>
-            <rect x="432" y="240" width="16" height="80" rx="3" fill="#0b141d" stroke="#3da9ff" stroke-width="1.4" opacity="0.9"/>
-            <rect x="408" y="96" width="40" height="18" rx="3" fill="#0b141d" stroke="#3a4a5e" stroke-width="1.4"/>
-            <!-- silkscreen labels -->
-            <g font-family="monospace" font-size="8" fill="#d9b06a" opacity="0.7">
-              <text x="70" y="150">J1</text><text x="238" y="156">MCU</text><text x="66" y="282">R1</text>
-              <text x="420" y="250">PWR</text><text x="250" y="274">RF</text>
-            </g>
-            <text x="272" y="52" font-family="monospace" font-size="9" fill="#41e2ff" opacity="0.5">PETER ADULOJU · PCB</text>
-          </svg>
-        </div>
-      </div>
-    </div>
+    <figure class="bench">
+      <img src="peter/46.webp" width="1536" height="864" fetchpriority="high" alt="Peter Aduloju seated at an electronics bench with a PCB layout and schematic on screen">
+      <figcaption>Peter Aduloju</figcaption>
+    </figure>
   </div>
   <div class="scroll-ind"><div class="mouse"></div>EXPLORE ENGINEERING</div>
 </section>
@@ -670,10 +607,9 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px;background:var(--bg-
   <div class="container">
     <div class="about-grid">
       <div class="reveal">
-        <div class="portrait float-anim" style="margin:0">
-          <div class="portrait-frame">
-            <img src="portrait.png" alt="Peter Aduloju, PCB & Embedded Systems Engineer">
-          </div>
+        <div class="studio" role="group" aria-label="Portraits of Peter Aduloju">
+          <img id="studioPhoto" loading="lazy" width="1152" height="1536" src="peter/40.webp" alt="Peter Aduloju in a black embroidered shirt with arms folded">
+          <div><button type="button" aria-label="Previous portrait">←</button><span aria-live="polite">01 / 08</span><button type="button" aria-label="Next portrait">→</button></div>
         </div>
       </div>
       <div class="about-text">
@@ -862,6 +798,88 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px;background:var(--bg-
       <span class="eyebrow reveal">PROCESS</span>
       <h2 class="reveal d1">FROM IDEA TO WORKING HARDWARE</h2>
       <p class="reveal d2">A structured engineering process designed to reduce risk and accelerate development.</p>
+    </div>
+    <div class="pcb-scene">
+      <div class="pcb-wrap">
+        <div class="pcb-glow"></div>
+        <div class="pcb" id="pcb3d">
+          <!-- Animated PCB board visual -->
+          <svg viewBox="0 0 520 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0d1624"/><stop offset="1" stop-color="#070b12"/>
+              </linearGradient>
+              <linearGradient id="tr" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#3da9ff"/><stop offset="1" stop-color="#41e2ff"/>
+              </linearGradient>
+              <filter id="g" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="2.2"/>
+              </filter>
+            </defs>
+            <!-- board -->
+            <rect x="40" y="40" width="440" height="340" rx="14" fill="url(#bd)" stroke="#1c2938" stroke-width="2"/>
+            <!-- mounting holes -->
+            <circle cx="62" cy="62" r="9" fill="#05080e" stroke="#3a4a5e" stroke-width="2"/>
+            <circle cx="458" cy="62" r="9" fill="#05080e" stroke="#3a4a5e" stroke-width="2"/>
+            <circle cx="62" cy="358" r="9" fill="#05080e" stroke="#3a4a5e" stroke-width="2"/>
+            <circle cx="458" cy="358" r="9" fill="#05080e" stroke="#3a4a5e" stroke-width="2"/>
+            <!-- ground pour grid -->
+            <g opacity="0.5" stroke="#1c2b3d" stroke-width="1">
+              <line x1="40" y1="120" x2="480" y2="120"/><line x1="40" y1="200" x2="480" y2="200"/><line x1="40" y1="280" x2="480" y2="280"/>
+              <line x1="120" y1="40" x2="120" y2="380"/><line x1="200" y1="40" x2="200" y2="380"/><line x1="280" y1="40" x2="280" y2="380"/><line x1="360" y1="40" x2="360" y2="380"/>
+            </g>
+            <!-- traces (animated pulses) -->
+            <g class="trace-pulse">
+              <path d="M120 100 H200 L260 160 H380" stroke="url(#tr)" stroke-width="2" fill="none" opacity="0.9"/>
+              <path d="M120 300 H260 L320 240 H440" stroke="url(#tr)" stroke-width="2" fill="none" opacity="0.7"/>
+              <path d="M160 40 V120 L220 160" stroke="#41e2ff" stroke-width="1.6" fill="none" opacity="0.6"/>
+              <path d="M440 160 H360 V240 H300" stroke="#41e2ff" stroke-width="1.6" fill="none" opacity="0.6"/>
+              <path d="M260 340 V260" stroke="url(#tr)" stroke-width="1.6" fill="none" opacity="0.7"/>
+            </g>
+            <!-- moving signal pulses -->
+            <g class="trace-pulse">
+              <circle r="3" fill="#41e2ff" filter="url(#g)">
+                <animateMotion dur="3s" repeatCount="indefinite" path="M120 80 H200 V60 H380"/>
+              </circle>
+              <circle r="3" fill="#3da9ff" filter="url(#g)">
+                <animateMotion dur="4s" repeatCount="indefinite" path="M120 300 H260 V240 H440"/>
+              </circle>
+              <circle r="2.6" fill="#41e2ff" filter="url(#g)">
+                <animateMotion dur="2.6s" repeatCount="indefinite" path="M180 340 V220"/>
+              </circle>
+            </g>
+            <!-- IC packages -->
+            <g>
+              <rect x="60" y="130" width="40" height="40" rx="3" fill="#141f30" stroke="#33465c" stroke-width="1.5"/>
+              <circle cx="70" cy="140" r="2.5" fill="#d9b06a"/>
+              <rect x="232" y="90" width="70" height="52" rx="3" fill="#0f1822" stroke="#3a4a5e" stroke-width="1.5"/>
+              <g stroke="#33465c" stroke-width="1.2">
+                <line x1="232" y1="102" x2="210" y2="102"/><line x1="232" y1="118" x2="210" y2="118"/><line x1="232" y1="134" x2="210" y2="134"/>
+                <line x1="302" y1="102" x2="324" y2="102"/><line x1="302" y1="118" x2="324" y2="118"/><line x1="302" y1="134" x2="324" y2="134"/>
+              </g>
+              <circle cx="241" cy="118" r="2" fill="#3da9ff"/>
+            </g>
+            <!-- SMD resistors / caps -->
+            <g fill="#0e1720" stroke="#2c3e52" stroke-width="1.2">
+              <rect x="60" y="252" width="18" height="10" rx="2"/><rect x="96" y="252" width="18" height="10" rx="2"/>
+              <rect x="132" y="252" width="18" height="10" rx="2"/><rect x="252" y="252" width="18" height="10" rx="2"/>
+              <rect x="288" y="252" width="18" height="10" rx="2"/><rect x="324" y="252" width="18" height="10" rx="2"/>
+              <rect x="360" y="288" width="18" height="10" rx="2"/><rect x="396" y="288" width="18" height="10" rx="2"/>
+              <rect x="196" y="140" width="16" height="24" rx="3"/><rect x="196" y="176" width="16" height="24" rx="3"/>
+            </g>
+            <!-- connectors -->
+            <rect x="60" y="176" width="24" height="56" rx="3" fill="#0b141d" stroke="#41e2ff" stroke-width="1.4" opacity="0.9"/>
+            <rect x="432" y="240" width="16" height="80" rx="3" fill="#0b141d" stroke="#3da9ff" stroke-width="1.4" opacity="0.9"/>
+            <rect x="408" y="96" width="40" height="18" rx="3" fill="#0b141d" stroke="#3a4a5e" stroke-width="1.4"/>
+            <!-- silkscreen labels -->
+            <g font-family="monospace" font-size="8" fill="#d9b06a" opacity="0.7">
+              <text x="70" y="150">J1</text><text x="238" y="156">MCU</text><text x="66" y="282">R1</text>
+              <text x="420" y="250">PWR</text><text x="250" y="274">RF</text>
+            </g>
+            <text x="272" y="52" font-family="monospace" font-size="9" fill="#41e2ff" opacity="0.5">PETER ADULOJU · PCB</text>
+          </svg>
+        </div>
+      </div>
     </div>
     <div class="proc-grid">
       <div class="proc reveal"><div class="big">01</div><h3>DISCOVERY</h3><p>Understand requirements, constraints, interfaces, mechanical requirements and target application.</p></div>
@@ -1055,6 +1073,7 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px;background:var(--bg-
     </div>
     <div class="contact-grid">
       <div>
+        <div class="peter-contact"><img src="peter/45.webp" alt="" loading="lazy" width="84" height="84"><div><strong>Peter Aduloju</strong><br>PCB Design &amp; Embedded Hardware Engineer</div></div>
         <div class="contact-card reveal">
           <h3><span class="ic ic-img"><img src="fiverr-logo.png" alt="Fiverr"></span>FIVERR</h3>
           <p>Start a project or request a custom engineering order.</p>
@@ -1431,6 +1450,20 @@ if(pcb && finePointer && !reduceMotion){
 /* ---------- footer year ---------- */
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
+<script>
+(()=>{
+ const photos=[[40,'in a black embroidered shirt with arms folded'],[42,'in a patterned pink shirt'],[44,'in a graphic jacket'],[38,'wearing a red tie, looking to the side'],[41,'with hands clasped'],[43,'adjusting his cuff'],[39,'with one hand in his pocket'],[37,'wearing a red tie, facing forward']];
+ const img=document.getElementById('studioPhoto'), box=img.parentElement;
+ let i=0;
+ box.querySelectorAll('button').forEach((btn,j)=>btn.onclick=()=>{
+   i=(i+(j?1:-1)+photos.length)%photos.length;
+   img.src='peter/'+photos[i][0]+'.webp';
+   img.alt='Peter Aduloju '+photos[i][1];
+   box.querySelector('span').textContent=String(i+1).padStart(2,'0')+' / 08';
+ });
+})();
+</script>
 </body>
 </html>
+
 
